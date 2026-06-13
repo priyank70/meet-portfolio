@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Meet Maraviya — Frontend Developer & AB Testing Specialist</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="Frontend Developer and CRO specialist with 8+ years building high-converting ecommerce experiences through A/B testing, Shopify development, and precision frontend engineering." />
+  <meta name="keywords" content="frontend developer, CRO developer, A/B testing, Shopify developer, Optimizely, Adobe Target, ecommerce optimization, conversion rate optimization" />
+  <meta name="author" content="Meet Maraviya" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Meet Maraviya — Frontend Developer & AB Testing Specialist" />
+  <meta property="og:description" content="8+ years building high-converting ecommerce experiences through A/B testing, CRO, and frontend engineering." />
+  <meta property="og:type" content="website" />
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- CSS (order matters) -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Theme Script (prevents flashing) -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      // Default to light as requested
+      const theme = savedTheme || 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+  <!-- Favicon (inline SVG data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text y='.9em' x='50%' text-anchor='middle' font-size='62' font-family='sans-serif' font-weight='800' fill='white'>M</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ─── Scroll Progress Bar ──────────────────────────── -->
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- NAVIGATION                                         -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Meet Maraviya – back to top">
+        <div class="nav-monogram" aria-hidden="true">MM</div>
+        <span class="nav-name">Meet Maraviya</span>
+      </a>
+
+      <!-- Nav links -->
+      <div id="nav-links" class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="btn btn--ghost btn--sm" aria-label="Toggle theme" style="width:36px; padding:0; justify-content:center;">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+
+        <a href="mailto:meet.maraviya@gmail.com" class="btn btn--primary btn--sm" id="nav-hire-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Hire Me
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button
+          id="nav-toggle"
+          class="nav-menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- HERO                                               -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="hero" aria-labelledby="hero-title">
+
+    <!-- Animated background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <!-- Availability badge -->
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        Available for Freelance Work
+      </div>
+
+      <!-- Headline -->
+      <h1 class="hero-title" id="hero-title">
+        Frontend Developer &<br>
+        <span class="hero-title-accent">AB Testing Specialist</span>
+      </h1>
+
+      <!-- Sub -->
+      <p class="hero-sub">
+        I build high-converting ecommerce experiences through experimentation, CRO, and precision frontend engineering.
+      </p>
+
+      <!-- CTAs -->
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn--primary btn--lg" id="hero-view-projects">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          View Projects
+        </a>
+        <a href="#contact" class="btn btn--secondary btn--lg" id="hero-contact">
+          Contact Me
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll" aria-hidden="true">
+      <span class="hero-scroll-line"></span>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- STATS BAR                                          -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="stats" aria-label="Portfolio statistics">
+    <div class="stats-inner container">
+
+      <div class="stat-item anim-fadeup stagger-1" data-count="45" data-suffix="+">
+        <span class="stat-number" aria-label="45 plus total projects">0+</span>
+        <span class="stat-label">Total Projects</span>
+      </div>
+
+      <div class="stat-item anim-fadeup stagger-2" data-count="120" data-suffix="+">
+        <span class="stat-number" aria-label="120 plus AB tests">0+</span>
+        <span class="stat-label">A/B Tests Executed</span>
+      </div>
+
+      <div class="stat-item anim-fadeup stagger-3" data-count="10" data-suffix="">
+        <span class="stat-number" aria-label="10 page types">0</span>
+        <span class="stat-label">Page Types Optimised</span>
+      </div>
+
+      <div class="stat-item anim-fadeup stagger-4" data-count="8" data-suffix="+">
+        <span class="stat-number" aria-label="8 plus years experience">0+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- PROJECTS                                           -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="projects" class="section" aria-labelledby="projects-title">
+    <div class="container">
+
+      <!-- Section header -->
+      <div class="section-header anim-fadeup">
+        <div class="section-eyebrow">Case Studies</div>
+        <h2 class="section-title" id="projects-title">Featured Work</h2>
+        <p class="section-desc">
+          A curated selection of A/B tests, CRO experiments, and frontend projects across ecommerce and SaaS — each with real results.
+        </p>
+      </div>
+
+      <!-- Controls -->
+      <div class="projects-controls anim-fadeup stagger-2">
+        <!-- Search + Sort row -->
+        <div class="projects-search-row">
+          <!-- Search -->
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search projects, tech, categories…"
+              aria-label="Search projects"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+
+          <!-- Sort -->
+          <select id="sort-select" class="sort-select" aria-label="Sort projects">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="featured">Featured First</option>
+            <option value="category">By Category</option>
+          </select>
+        </div>
+
+        <!-- Category filter pills -->
+        <div class="category-filters" role="group" aria-label="Filter by category">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+
+      <!-- Results meta -->
+      <div class="results-meta" aria-live="polite" aria-atomic="true">
+        <div class="results-count" id="results-count">
+          <span>12</span> projects
+        </div>
+        <div style="font-size:var(--text-xs);color:var(--color-text-muted);">
+          Click any card to view full case study
+        </div>
+      </div>
+
+      <!-- Project grid (rendered by filters.js) -->
+      <div id="project-grid" role="list" aria-label="Project case studies">
+        <!-- Cards rendered dynamically -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- SKILLS                                             -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="skills" class="section" aria-labelledby="skills-title">
+    <div class="container">
+
+      <div class="section-header anim-fadeup">
+        <div class="section-eyebrow">Expertise</div>
+        <h2 class="section-title" id="skills-title">Skills & Tools</h2>
+        <p class="section-desc">
+          A comprehensive toolkit built over 8+ years of frontend development, design, CMS management, and A/B testing.
+        </p>
+      </div>
+
+      <!-- Skills grid rendered by app.js -->
+      <div class="skills-grid">
+        <!-- Rendered dynamically -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- ABOUT                                              -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="container">
+
+      <div class="about-grid">
+        <!-- Left: text -->
+        <div class="about-text anim-fadeup">
+          <div class="section-eyebrow">About</div>
+          <h2 class="section-title" id="about-title">The Rare Combination</h2>
+          <p>
+            I'm a passionate, enthusiastic, and professional Web Designer / Front-End Developer who loves nothing more than creating and developing beautiful web experiences using all the skills I've acquired over 8+ years of dedication to studying and freelancing.
+          </p>
+          <p>
+            What sets me apart is the rare combination of deep frontend engineering skills and a data-driven testing mindset. I don't just build — I experiment, measure, and optimise until the numbers move.
+          </p>
+          <p>
+            If you're looking for a technical expert, designer/developer, and project manager who understands both the code and the conversion — I'm your person.
+          </p>
+          <div style="margin-top:var(--space-8);">
+            <a href="#contact" class="btn btn--primary">Let's Work Together</a>
+          </div>
+        </div>
+
+        <!-- Right: feature cards -->
+        <div class="about-cards anim-fadeup stagger-2">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- CONTACT                                            -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-inner">
+
+        <div class="anim-fadeup">
+          <div class="section-eyebrow" style="justify-content:center;">Get In Touch</div>
+          <h2 class="contact-title" id="contact-title">
+            Let's Build Something<br>
+            <span style="background:linear-gradient(135deg,var(--color-accent-light),#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">That Converts</span>
+          </h2>
+        </div>
+
+        <p class="contact-desc anim-fadeup stagger-2">
+          Whether you need A/B testing strategy, a Shopify build, landing page optimisation, or full CRO consulting — I'd love to hear about your project.
+        </p>
+
+        <div class="contact-cta anim-fadeup stagger-3">
+          <a href="mailto:meet.maraviya@gmail.com" class="btn btn--primary btn--lg" id="contact-email-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Send Email
+          </a>
+          <a href="https://linkedin.com/in/meetmaraviya" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--lg" id="contact-linkedin-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Contact links row -->
+        <div class="contact-links anim-fadeup stagger-4">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- FOOTER                                             -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <span class="footer-copy" id="footer-copy">© 2024 Meet Maraviya. All rights reserved.</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#hero"     class="footer-link">Top</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#skills"   class="footer-link">Skills</a>
+        <a href="#contact"  class="footer-link">Contact</a>
+        <a href="https://linkedin.com/in/meetmaraviya" class="footer-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- CASE STUDY MODAL                                   -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <div id="modal-overlay" role="dialog" aria-modal="true" aria-label="Case study" aria-hidden="true">
+
+    <!-- Backdrop -->
+    <div class="modal-backdrop" aria-hidden="true"></div>
+
+    <!-- Panel -->
+    <div id="modal-panel">
+
+      <!-- Sticky header -->
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <div class="modal-category-dot" id="modal-category-dot"></div>
+          <span class="modal-header-title" id="modal-header-title">Case Study</span>
+        </div>
+        <button class="modal-close" id="modal-close-btn" onclick="window.modal.close()" aria-label="Close case study">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Scrollable body -->
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by modal.js -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- FULL PAGE LIGHTBOX                                 -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <div id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Full screen image view" aria-hidden="true" class="lightbox">
+    <div class="lightbox-backdrop" onclick="window.lightbox.close()"></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-header">
+        <div class="lightbox-tabs">
+          <button class="lightbox-tab active" data-mode="before" onclick="window.lightbox.setMode('before')">Before</button>
+          <button class="lightbox-tab" data-mode="after" onclick="window.lightbox.setMode('after')">After</button>
+        </div>
+        <button class="lightbox-close" onclick="window.lightbox.close()" aria-label="Close fullscreen view">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-scroll">
+        <img id="lightbox-image" src="" alt="Full screen preview" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- SCRIPTS (order matters: data → utils → components → ...) -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/comparison.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+
+  <!-- Sync modal ARIA state with is-open class -->
+  <script>
+    (function() {
+      const overlay = document.getElementById('modal-overlay');
+      if (!overlay) return;
+      const obs = new MutationObserver(()=>{
+        const isOpen = overlay.classList.contains('is-open');
+        overlay.setAttribute('aria-hidden', !isOpen);
+      });
+      obs.observe(overlay, { attributes: true, attributeFilter: ['class'] });
+    })();
+  </script>
+
+</body>
+</html>
